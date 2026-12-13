@@ -1,0 +1,41 @@
+// Two hand-drawn maps. Legend in config.js TERRAIN; L = lighthouse (beam origin).
+export const MAPS = [
+  {
+    id: "causeway",
+    title: "Map 1 · The Low Causeway",
+    objective: "Defeat all 6 tide-shades before the light fails.",
+    holdRounds: 0,
+    rows: [
+      "WW...L..#..W",
+      "W..C.~~..C.W",
+      "...~~..C....",
+      ".C.~~.##..C.",
+      "....~~......",
+      ".^..~~..C.~.",
+      "...C.~~..~~.",
+      "W....~~.#..W",
+      "WW..C....#WW",
+    ],
+    wardens: [["keeper", 1, 4], ["harpoon", 0, 3], ["lens", 0, 5], ["gull", 2, 6]],
+    shades: [["shade", 9, 3], ["hound", 10, 5], ["archer", 11, 2], ["shade", 8, 6], ["brute", 10, 4], ["shade", 11, 6]],
+  },
+  {
+    id: "lamprock",
+    title: "Map 2 · Lamp Rock",
+    objective: "Hold the beacon ring 2 full rounds — or defeat all 7 shades.",
+    holdRounds: 2,
+    rows: [
+      "WW..#..L..WW",
+      "W...~~....#W",
+      "..C.~~.^^...",
+      ".~~..CBB^.~.",
+      "...#.CBB....",
+      ".^...~~..C..",
+      "..C.~~.##.~.",
+      "W....~~...CW",
+      "WW.#....#WWW",
+    ],
+    wardens: [["keeper", 1, 5], ["harpoon", 0, 4], ["lens", 1, 7], ["gull", 2, 2]],
+    shades: [["hound", 10, 3], ["archer", 9, 1], ["shade", 9, 5], ["brute", 10, 6], ["shade", 8, 2], ["archer", 9, 7], ["hound", 10, 4]],
+  },
+];
